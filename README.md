@@ -1,7 +1,6 @@
 <div align="center">
 
 # Franz
-[![committers.top badge](https://user-badge.committers.top/singapore_public/USERNAME.svg)](https://user-badge.committers.top/singapore_public/USERNAME)
 
 ### Build with curiosity. Verify with evidence.
 
